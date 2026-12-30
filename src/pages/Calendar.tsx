@@ -187,7 +187,7 @@ export const CalendarPage: React.FC = () => {
   return (
     <div className="flex h-full overflow-hidden">
       {/* Main Calendar View */}
-      <div className="flex-1 flex flex-col overflow-hidden p-6">
+      <div className="flex-1 min-w-0 flex flex-col overflow-y-auto p-6">
         {/* Top Header & Actions */}
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-4">
           <div>
@@ -284,7 +284,7 @@ export const CalendarPage: React.FC = () => {
         </div>
 
         {/* Calendar Grid */}
-        <div className="grid grid-cols-7 flex-1 border border-gray-200 dark:border-gray-700 rounded-2xl overflow-hidden bg-white dark:bg-gray-900">
+        <div className="grid grid-cols-7 flex-shrink-0 border border-gray-200 dark:border-gray-700 rounded-2xl overflow-hidden bg-white dark:bg-gray-900">
           {paddedDays.map((day, idx) => {
             if (!day) {
               return (
