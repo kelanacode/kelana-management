@@ -187,7 +187,7 @@ export const CalendarPage: React.FC = () => {
   return (
     <div className="flex h-full overflow-hidden">
       {/* Main Calendar View */}
-      <div className="flex-1 min-w-0 flex flex-col overflow-y-auto p-6">
+      <div className="flex-1 min-w-0 flex flex-col overflow-y-auto p-6 [&>*]:flex-shrink-0">
         {/* Top Header & Actions */}
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-4">
           <div>
